@@ -1,0 +1,48 @@
+.page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 4dvh, 40px);
+  padding: 20px;
+}
+
+.title {
+  display: grid;
+  place-items: center;
+  min-height: 2.3em;
+  margin: 0;
+  font-size: clamp(1.7rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.button {
+  min-width: 220px;
+  padding: 16px 40px;
+  border: 0;
+  border-radius: 999px;
+  background: #ffd66b;
+  color: #1d1b4b;
+  font: inherit;
+  font-size: 1.6rem;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.button:active {
+  translate: 0 2px;
+}
+
+.button:focus-visible {
+  outline: 4px solid #fff8e7;
+  outline-offset: 4px;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

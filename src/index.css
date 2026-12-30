@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-rounded, 'SF Pro Rounded', 'Nunito', 'Trebuchet MS', system-ui, sans-serif;
+  background: #1d1b4b;
+  color: #fff8e7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
